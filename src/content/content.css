@@ -1,0 +1,23 @@
+/* CodeSnap — Content Script Styles */
+/* Scoped to prevent conflicts with host pages */
+
+#codesnap-toast-overlay {
+  all: initial !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  z-index: 2147483647 !important;
+}
+
+#codesnap-capture-btn {
+  all: initial !important;
+  pointer-events: auto !important;
+}
+
+#codesnap-capture-btn * {
+  all: initial !important;
+  font-family: system-ui, -apple-system, sans-serif !important;
+}

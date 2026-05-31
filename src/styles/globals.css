@@ -1,0 +1,68 @@
+/* CodeSnap — Global Styles | Prism-themed syntax colors */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --cs-bg-primary: #1a1b2e;
+    --cs-bg-secondary: #242538;
+    --cs-bg-tertiary: #2d2e44;
+    --cs-accent: #7c3aed;
+    --cs-accent-light: #a78bfa;
+    --cs-text-primary: #e2e8f0;
+    --cs-text-secondary: #94a3b8;
+    --cs-success: #10b981;
+    --cs-error: #ef4444;
+    --cs-warning: #f59e0b;
+    --cs-border: #374151;
+  }
+
+  body {
+    @apply bg-[var(--cs-bg-primary)] text-[var(--cs-text-primary)] font-sans antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--cs-bg-secondary);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--cs-border);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--cs-accent);
+  }
+}
+
+@layer components {
+  .cs-btn {
+    @apply px-3 py-1.5 rounded-md font-medium text-sm transition-all duration-150 cursor-pointer
+           border border-transparent hover:border-[var(--cs-accent)] active:scale-95;
+  }
+  .cs-btn-primary {
+    @apply cs-btn bg-[var(--cs-accent)] text-white hover:bg-[var(--cs-accent-light)];
+  }
+  .cs-btn-secondary {
+    @apply cs-btn bg-[var(--cs-bg-tertiary)] text-[var(--cs-text-secondary)] hover:text-white;
+  }
+  .cs-btn-danger {
+    @apply cs-btn bg-transparent text-[var(--cs-error)] hover:bg-red-500/10 border-red-500/20;
+  }
+  .cs-input {
+    @apply w-full px-3 py-2 rounded-md bg-[var(--cs-bg-secondary)] border border-[var(--cs-border)]
+           text-[var(--cs-text-primary)] text-sm placeholder-[var(--cs-text-secondary)]
+           focus:border-[var(--cs-accent)] focus:outline-none focus:ring-1 focus:ring-[var(--cs-accent)];
+  }
+  .cs-card {
+    @apply bg-[var(--cs-bg-secondary)] border border-[var(--cs-border)] rounded-lg p-3
+           hover:border-[var(--cs-accent)] transition-colors duration-150;
+  }
+  .cs-tag {
+    @apply inline-block px-2 py-0.5 rounded-full text-xs font-medium
+           bg-purple-500/20 text-purple-300 border border-purple-500/30;
+  }
+}

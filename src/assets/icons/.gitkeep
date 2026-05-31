@@ -1,0 +1,6 @@
+{
+  "manifest_version": 3,
+  "name": "CodeSnap — Dev Snippet Manager",
+  "version": "1.0.0",
+  "description": "Capture, organize, and export code snippets from any website"
+}
